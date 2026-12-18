@@ -5,7 +5,7 @@
 ;; Author: Théo Bori <theobori@disroot.org>
 ;; Maintainer: Théo Bori <theobori@disroot.org>
 ;; Keywords: tools
-;; URL: https://github.com/theobori/dashboard-ddnet.el
+;; URL: https://github.com/theobori/dashboard-ddnet
 ;; Version: 1.0.0
 ;; Package-Requires: ((emacs "30.1") (dashboard "1.8.0") (request "0.3.3"))
 
